@@ -1,0 +1,108 @@
+body
+{
+    margin:0px;
+    background-color: #1E1E1E;
+}
+.head1
+{
+    text-align: center;
+    background-color: #B5541A;
+        border-radius: 10px;
+        height:100px;
+       display: flex;
+        justify-content: center;
+        align-items: center;
+        margin:20px;
+
+}
+.acs
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.acs1
+{
+    margin-top: 200px;
+    text-align: center;
+}
+.buttons
+{
+   
+    height: 100px; 
+    border-radius: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-left: 30px;
+    font-size: 30px;
+    background-color:#2A2A2A ;
+    color: #EDEDED;
+}
+.benzi
+{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+}
+.box
+{
+    font-size: 40px;
+}
+.comp
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #3A342C;
+    border-radius: 20px;
+    width: 400px;
+}
+.hum
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+background-color: #3A342C;
+border-radius: 20px;
+width: 400px;
+
+}
+.div5
+{
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    background-color: aquamarine;
+   border-radius: 20px;
+   margin-left: 20px;
+   margin-right: 20px;
+   font-size:30px;
+}
+
+.div5.round {
+  background-color: rgba(27, 94, 8, 0.552);
+  color: #EDEDED;
+}
+
+.div5.win {
+  background: #1F4D3D;
+  color: #6EE7B7;
+}
+
+.div5.lose {
+  background: #4D1F1F;
+  color: #F0A0A0;
+}
+
+.div5.tie {
+  background: #3A3A3A;
+  color: #CFCFCF;
+}
