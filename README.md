@@ -6,7 +6,8 @@ Project](https://www.theodinproject.com/) curriculum.
 
 ## Preview
 
-![Rock Paper Scissors Preview](./images/preview.png)
+<img width="1876" height="936" alt="Screenshot 2026-08-31 142230" src="https://github.com/user-attachments/assets/04730b96-b109-4f94-a335-03ce82308432" />
+
 
 ## Live Demo
 
